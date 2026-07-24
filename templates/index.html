@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>AI Blog Generator</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>AI Blog Generator</h1>
+
+    <input
+        type="text"
+        id="topic"
+        placeholder="Enter Blog Topic">
+
+    <button onclick="generateBlog()">
+        Generate Blog
+    </button>
+
+    <div id="loading"></div>
+
+    <div id="blog"></div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
