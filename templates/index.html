@@ -1,37 +1,76 @@
 <!DOCTYPE html>
+
 <html>
 
 <head>
 
-    <title>AI Blog Generator</title>
+<title>AI Blog Generator</title>
 
-    <link rel="stylesheet"
-          href="{{ url_for('static', filename='style.css') }}">
+<link rel="stylesheet" href="{{url_for('static',filename='style.css')}}">
 
 </head>
 
+
 <body>
+
 
 <div class="container">
 
-    <h1>AI Blog Generator</h1>
 
-    <input
-        type="text"
-        id="topic"
-        placeholder="Enter Blog Topic">
+<h1>AI Blog Generator</h1>
 
-    <button onclick="generateBlog()">
-        Generate Blog
-    </button>
 
-    <div id="loading"></div>
+<p>
+Generate professional blogs using AI
+</p>
 
-    <div id="blog"></div>
+
+
+<div class="input-box">
+
+<input 
+id="topic"
+placeholder="Enter blog topic">
+
+
+<button onclick="generateBlog()">
+Generate
+</button>
+
 
 </div>
 
-<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+
+<div id="loading">
+
+Generating Blog...
+
+</div>
+
+
+
+<div class="blog-box">
+
+<h2>
+Generated Blog
+</h2>
+
+<div id="result">
+Your blog will appear here...
+</div>
+
+
+</div class="action-buttons">
+<button class="black-btn" onclick="clearBlog()">Clear</button>
+<button class="black-btn" onclick="downloadBlog()">Download</button>
+</div>
+
+
+
+<script src="{{url_for('static',filename='script.js')}}"></script>
+
 
 </body>
+
 </html>
